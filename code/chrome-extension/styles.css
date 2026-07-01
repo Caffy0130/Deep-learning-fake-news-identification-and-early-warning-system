@@ -1,0 +1,52 @@
+/* 假訊息檢測器樣式 */
+#fake-news-detector-result {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif !important;
+    line-height: 1.4 !important;
+    text-align: left !important;
+    direction: ltr !important;
+}
+
+#fake-news-detector-result * {
+    box-sizing: border-box !important;
+}
+
+/* 動畫效果 */
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+#fake-news-detector-result {
+    animation: slideInRight 0.3s ease-out !important;
+}
+
+/* 響應式設計 */
+@media (max-width: 768px) {
+    #fake-news-detector-result {
+        width: calc(100vw - 40px) !important;
+        right: 20px !important;
+        left: 20px !important;
+    }
+}
+
+/* 高對比度模式支援 */
+@media (prefers-contrast: high) {
+    #fake-news-detector-result {
+        border-width: 3px !important;
+    }
+}
+
+/* 深色主題支援 */
+@media (prefers-color-scheme: dark) {
+    #fake-news-detector-result {
+        background: #2d2d2d !important;
+        color: #ffffff !important;
+        border-color: #555555 !important;
+    }
+}
